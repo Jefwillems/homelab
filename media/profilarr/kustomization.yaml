@@ -4,7 +4,7 @@ kind: Kustomization
 helmCharts:
   - name: profilarr
     repo: oci://oci.trueforge.org/truecharts
-    version: 6.0.0
+    version: 6.0.1
     releaseName: profilarr
     valuesFile: values.yaml
 
