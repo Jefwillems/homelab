@@ -6,20 +6,20 @@ namespace: observability
 helmCharts:
   - name: kube-prometheus-stack
     repo: https://prometheus-community.github.io/helm-charts
-    version: '94.7.1'
+    version: '95.0.0'
     releaseName: kube-prometheus-stack
     namespace: observability
     valuesFile: values/values.yaml
     includeCRDs: true
   - name: loki
     repo: https://grafana-community.github.io/helm-charts
-    version: '21.6.7'
+    version: '22.0.0'
     releaseName: loki
     namespace: observability
     valuesFile: values/loki.yaml
   - name: alloy
     repo: https://grafana.github.io/helm-charts
-    version: '1.16.1'
+    version: '1.16.0'
     releaseName: alloy
     namespace: observability
     valuesFile: values/alloy.yaml
