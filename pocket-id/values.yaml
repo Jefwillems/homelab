@@ -1,5 +1,3 @@
-instance:
-  enabled: false
 operator:
   resources:
     limits:
