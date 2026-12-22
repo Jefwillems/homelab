@@ -23,6 +23,7 @@ spec:
               mkdir -p \
                 /data/media/tv \
                 /data/media/movies \
+                /data/media/home \
                 /data/downloads/torrents \
                 /data/downloads/usenet
               chown -R 568:568 /data
