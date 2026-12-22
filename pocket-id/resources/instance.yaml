@@ -4,7 +4,7 @@ kind: PocketIDInstance
 metadata:
   name: pocket-id
 spec:
-  image: ghcr.io/pocket-id/pocket-id:v2.19.3-distroless@sha256:523271bff6390c33f149117915f63a375e49c6856695f3da71f9405954b7bb24
+  image: ghcr.io/pocket-id/pocket-id:v3.3.0@sha256:61e663242502fd0db1207219b3837ac08e6cfa3b82c5391b22852a5fd758aa75
   encryptionKey:
     valueFrom:
       secretKeyRef:
@@ -19,10 +19,7 @@ spec:
   trustedProxies:
     enabled: true
   emailNotifications:
-    apiKeyExpiration: true
-    loginNotification: true
-    oneTimeAccessAsAdmin: true
-    verification: true
+    verificationMode: required
   metrics:
     enabled: true
   smtp:
