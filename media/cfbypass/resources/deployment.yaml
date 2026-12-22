@@ -21,7 +21,7 @@ spec:
           protocol: TCP
         env:
         - name: CF_BROWSERS
-          value: 2
+          value: "2"
         - name: CF_CACHE_ENABLED
           value: "true"
         - name: PORT
