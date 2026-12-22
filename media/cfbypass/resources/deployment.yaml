@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cfbypass
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cfbypass
+  template:
+    metadata:
+      labels:
+        app: cfbypass
+    spec:
+      containers:
+      - name: cfbypass
+        image: ghcr.io/athuld/goandbypasscloudflare:3.0.3
+        ports:
+        - containerPort: 8191
+          name: http
+          protocol: TCP
+        env:
+        - name: CF_BROWSERS
+          value: 2
+        - name: CF_CACHE_ENABLED
+          value: "true"
+        - name: PORT
+          value: "8191"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: http
+          initialDelaySeconds: 5
+          periodSeconds: 15
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: http
+          initialDelaySeconds: 5
+          periodSeconds: 15
+          
