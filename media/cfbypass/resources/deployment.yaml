@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: cfbypass
-        image: ghcr.io/athuld/goandbypasscloudflare:3.0.5
+        image: ghcr.io/athuld/goandbypasscloudflare:3.0.7
         ports:
         - containerPort: 8191
           name: http
